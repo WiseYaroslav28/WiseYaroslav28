@@ -10,24 +10,30 @@
 [![VC.ru](https://img.shields.io/badge/📰_VC.ru-Блог_автора-E84393?style=for-the-badge)](https://vc.ru/id6168328)
 [![Order Custom Dev](https://img.shields.io/badge/💬_Заказать_разработку-GitHub_Request-10b981?style=for-the-badge)](https://github.com/WiseYaroslav28/antigravity-features-v2/issues/new/choose)
 
+[![Dev.to](https://img.shields.io/badge/Dev.to-EN-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/yaroslav_wise_48c47c08c84)
+[![Hashnode](https://img.shields.io/badge/Hashnode-8_Languages-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://wiseyaroslav.hashnode.dev)
+[![Qiita](https://img.shields.io/badge/Qiita-日本語-55C500?style=for-the-badge&logo=qiita&logoColor=white)](https://qiita.com/WiseYaroslav28)
+[![Velog](https://img.shields.io/badge/Velog-한국어-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@wiseyaroslav28/posts)
+[![TabNews](https://img.shields.io/badge/TabNews-PT--BR-24292F?style=for-the-badge)](https://www.tabnews.com.br/Yaroslav)
+
 </div>
 
 ---
 
 ## 🚀 Ключевые открытые проекты / Flagship Open-Source Projects
 
-### 1. [🇷🇺 Google AntiGravity 2.0 — 100% Русификатор & MCP Auto-Updater (`antigravity-features-v2`)](https://github.com/WiseYaroslav28/antigravity-features-v2)
-> Полная локализация интерфейса агентной среды **Google AntiGravity 2.0** для **Windows 10/11 и macOS** с переключением `EN | RU` за `0 мс` без перезапуска, живым автообновлением через **Model Context Protocol (MCP)** + **Chrome DevTools Protocol (CDP)**, сохранением геометрии окна на 2-м мониторе и исправлением системного трея.
+### 1. [🌍 AntiGravity Features (Toolkit) — 12 Languages, Local Memory & BYOK MCP (`antigravity-features-v2`)](https://github.com/WiseYaroslav28/antigravity-features-v2)
+> Бесплатный open-source (MIT) тулкит для **Google AntiGravity 2.0** (**Windows, macOS и Linux**): локализация на **12 языков** за `0 мс` (`9 380+` строк + 118+ плагинов), **4-слойная локальная память** (`BM25+` ~38 мс, граф связей ~3 мс, офлайн `ONNX`, `MCP`), нативный BYOK **`gemini-decision-1`** (0 выходных токенов), **Context X-Ray**, закладки, **Wrapped / PNG-чеки** (`9:16` и `1:1`), локальный **`/guide` (12 языков)** и ручной 6-шаговый Spotlight-тур.
 
 - **Установка в 1 строку (Windows PowerShell):**
   ```powershell
   irm https://raw.githubusercontent.com/WiseYaroslav28/antigravity-features-v2/main/install.ps1 | iex
   ```
-- **Установка в 1 строку (macOS Terminal):**
+- **Установка в 1 строку (macOS & Linux Terminal):**
   ```bash
   curl -fsSL https://raw.githubusercontent.com/WiseYaroslav28/antigravity-features-v2/main/install.sh | bash
   ```
-- 📺 [**Видеообзор на YouTube**](https://www.youtube.com/shorts/sucYFc3UqpM) • 📖 [**Разбор архитектуры на Хабре**](https://habr.com/ru/articles/1104106/) • 📰 [**Статья на VC.ru**](https://vc.ru/id6168328/3229744-rusifikator-google-antigravity-2-0-avtoobnovleniem-cherez-mcp)
+- 📺 [**Видеообзор 4:38 (12 языков)**](https://www.youtube.com/watch?v=pFqSHtb3S3g) • 📖 [**Хабр (RU)**](https://habr.com/ru/articles/1116180/) • 📰 [**VC.ru (RU)**](https://vc.ru/id6168328) • 🌐 [**Dev.to (EN)**](https://dev.to/yaroslav_wise_48c47c08c84) • 📝 [**Hashnode (8 яз.)**](https://wiseyaroslav.hashnode.dev) • 🇯🇵 [**Qiita**](https://qiita.com/WiseYaroslav28) • 🇰🇷 [**Velog**](https://velog.io/@wiseyaroslav28/posts) • 🇧🇷 [**TabNews**](https://www.tabnews.com.br/Yaroslav)
 
 ---
 
