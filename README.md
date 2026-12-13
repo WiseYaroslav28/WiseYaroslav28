@@ -37,7 +37,7 @@
 
 ### Заказная разработка и поддержка
 - Делаю под ключ кастомные MCP-серверы, навыки (`Skills`), агентные пайплайны под **AntiGravity, Codex и Claude Code**, а также нативные десктопные и веб-приложения (Rust, Tauri v2, TypeScript, Next.js, Electron, Python). [Оставить заявку](https://github.com/WiseYaroslav28/antigravity-features-v2/issues/new/choose).
-- Поддержать развитие open-source: [Tribute Web (карты РФ и мира)](https://web.tribute.tg/d/SGR) · [Telegram Tribute (карты и Stars)](https://t.me/tribute/app?startapp=dSGR) · крипто `ETH / ERC-20` внизу страницы.
+- Поддержать развитие open-source: [Tribute Web (карты РФ и мира)](https://web.tribute.tg/d/Wiv) · [Telegram Tribute (карты и Stars)](https://t.me/tribute/app?startapp=dWiv) · крипто `ETH / ERC-20` внизу страницы.
 
 </details>
 
@@ -115,13 +115,13 @@ If these tools save you time every day, you can support ongoing development from
 
 <div align="center">
 
-[![Donate via Tribute Web](https://img.shields.io/badge/Bank_Cards_Global_%26_RU-Tribute_Web-ff4b4b?style=for-the-badge)](https://web.tribute.tg/d/SGR)
-[![Donate via Telegram](https://img.shields.io/badge/Telegram_Tribute-Cards_%26_Stars-2CA5E0?style=for-the-badge)](https://t.me/tribute/app?startapp=dSGR)
+[![Donate via Tribute Web](https://img.shields.io/badge/Bank_Cards_Global_%26_RU-Tribute_Web-ff4b4b?style=for-the-badge)](https://web.tribute.tg/d/Wiv)
+[![Donate via Telegram](https://img.shields.io/badge/Telegram_Tribute-Cards_%26_Stars-2CA5E0?style=for-the-badge)](https://t.me/tribute/app?startapp=dWiv)
 
 </div>
 
-- **Bank cards (Global & RU):** [https://web.tribute.tg/d/SGR](https://web.tribute.tg/d/SGR)
-- **Telegram (Cards & Telegram Stars):** [https://t.me/tribute/app?startapp=dSGR](https://t.me/tribute/app?startapp=dSGR)
+- **Bank cards (Global & RU):** [https://web.tribute.tg/d/Wiv](https://web.tribute.tg/d/Wiv)
+- **Telegram (Cards & Telegram Stars):** [https://t.me/tribute/app?startapp=dWiv](https://t.me/tribute/app?startapp=dWiv)
 - **Crypto (`ETH` / any `ERC-20` token such as `USDT`, `USDC` on Ethereum):**
   ```text
   0x729D819802EF2B8Eaab8eE7F0431fE1d288E6688
